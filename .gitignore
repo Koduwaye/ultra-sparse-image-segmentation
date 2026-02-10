@@ -1,0 +1,13 @@
+# Model checkpoints
+*.pt
+*.pth
+
+# Data files
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
